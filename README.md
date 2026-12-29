@@ -1,7 +1,7 @@
 # 🏥 AI Hospital Resource Allocation Prediction
 
 A Streamlit-based web application that uses trained machine learning models to predict hospital resource allocation outcomes — helping healthcare administrators make proactive decisions.
-
+Link: https://aihospitalresourceallocationprediction.streamlit.app/
 ---
 
 ## 🔍 Overview
